@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "208446259679",
+    "project_id": "autogiro-e48fa",
+    "storage_bucket": "autogiro-e48fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208446259679:android:63e18542badddc645c846a",
+        "android_client_info": {
+          "package_name": "com.example.autogiro_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADsXZC3ZbBWFJXlwjaywYq03jYZ_GAgTE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

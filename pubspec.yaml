@@ -1,0 +1,60 @@
+name: autogiro_app
+description: App para compra de veículos - Autogiro
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # HTTP & API
+  dio: ^5.4.0
+  dio_cookie_manager: ^3.1.1
+  cookie_jar: ^4.0.8
+  http: ^1.1.0
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  
+  # Images
+  cached_network_image: ^3.3.1
+  
+  # UI
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  
+  # Utils
+  intl: ^0.18.1
+  url_launcher: ^6.3.2
+  firebase_core: ^4.1.1
+  firebase_messaging: ^16.0.2
+  flutter_local_notifications: ^19.4.2
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/img/logoautogirocom.png
+    - assets/img/logoautogiro.png
+    - assets/img/logobrancaautogiro.png
+    - assets/img/splash.gif
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/img/logoautogirocom.png"
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_foreground: "assets/img/logoautogirocom.png"
